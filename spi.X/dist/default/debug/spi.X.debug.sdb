@@ -1,0 +1,201 @@
+[p GLOBOPT AUTOSTATIC IEEE_DBL IEEE_FLT PIC14 PICREGULAR PICMID ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 16F887 ]
+[d frameptr 0 ]
+"1 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\abs.c
+[v _abs abs `(i  1 e 2 0 ]
+"5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+[v ___awdiv __awdiv `(i  1 e 2 0 ]
+"5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+"10 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"4 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+"6 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\pic\__eeprom.c
+[v ___eecpymem __eecpymem `(v  1 e 1 0 ]
+"39
+[v ___memcpyee __memcpyee `(v  1 e 1 0 ]
+"34 C:\Users\PC\MPLABXProjects\spi.X\newmain.c
+[v _main main `(v  1 e 1 0 ]
+"100
+[v _ADXL345_Read ADXL345_Read `(uc  1 e 1 0 ]
+"119
+[v _ADXL345_Write ADXL345_Write `(v  1 e 1 0 ]
+"134
+[v _ADXL345_ReadXYZ ADXL345_ReadXYZ `(v  1 e 1 0 ]
+"164
+[v _DisplayAcceleration DisplayAcceleration `(v  1 e 1 0 ]
+"352 C:/Program Files/Microchip/MPLABX/v6.25/packs/Microchip/PIC16Fxxx_DFP/1.6.156/xc8\pic\include\proc/pic16f887.h
+[v _PORTD PORTD `VEuc  1 e 1 @8 ]
+[s S65 . 1 `uc 1 RD0 1 0 :1:0 
+`uc 1 RD1 1 0 :1:1 
+`uc 1 RD2 1 0 :1:2 
+`uc 1 RD3 1 0 :1:3 
+`uc 1 RD4 1 0 :1:4 
+`uc 1 RD5 1 0 :1:5 
+`uc 1 RD6 1 0 :1:6 
+`uc 1 RD7 1 0 :1:7 
+]
+"369
+[u S74 . 1 `S65 1 . 1 0 ]
+[v _PORTDbits PORTDbits `VES74  1 e 1 @8 ]
+"843
+[v _SSPBUF SSPBUF `VEuc  1 e 1 @19 ]
+"850
+[v _SSPCON SSPCON `VEuc  1 e 1 @20 ]
+"1602
+[v _TRISD TRISD `VEuc  1 e 1 @136 ]
+"1862
+[v _OSCCON OSCCON `VEuc  1 e 1 @143 ]
+"2177
+[v _SSPSTAT SSPSTAT `VEuc  1 e 1 @148 ]
+[s S87 . 1 `uc 1 BF 1 0 :1:0 
+`uc 1 UA 1 0 :1:1 
+`uc 1 R_nW 1 0 :1:2 
+`uc 1 S 1 0 :1:3 
+`uc 1 P 1 0 :1:4 
+`uc 1 D_nA 1 0 :1:5 
+`uc 1 CKE 1 0 :1:6 
+`uc 1 SMP 1 0 :1:7 
+]
+"2231
+[s S96 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 R 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 D 1 0 :1:5 
+]
+[s S101 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 I2C_READ 1 0 :1:2 
+`uc 1 I2C_START 1 0 :1:3 
+`uc 1 I2C_STOP 1 0 :1:4 
+`uc 1 I2C_DATA 1 0 :1:5 
+]
+[s S107 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 nW 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 nA 1 0 :1:5 
+]
+[s S112 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 nWRITE 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 nADDRESS 1 0 :1:5 
+]
+[s S117 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 R_W 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 D_A 1 0 :1:5 
+]
+[s S122 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 READ_WRITE 1 0 :1:2 
+`uc 1 . 1 0 :2:3 
+`uc 1 DATA_ADDRESS 1 0 :1:5 
+]
+[u S127 . 1 `S87 1 . 1 0 `S96 1 . 1 0 `S101 1 . 1 0 `S107 1 . 1 0 `S112 1 . 1 0 `S117 1 . 1 0 `S122 1 . 1 0 ]
+[v _SSPSTATbits SSPSTATbits `VES127  1 e 1 @148 ]
+"3387
+[v _ANSEL ANSEL `VEuc  1 e 1 @392 ]
+"3449
+[v _ANSELH ANSELH `VEuc  1 e 1 @393 ]
+"4098
+[v _RA5 RA5 `VEb  1 e 0 @45 ]
+"4419
+[v _TRISA5 TRISA5 `VEb  1 e 0 @1069 ]
+"4461
+[v _TRISC3 TRISC3 `VEb  1 e 0 @1083 ]
+"4464
+[v _TRISC4 TRISC4 `VEb  1 e 0 @1084 ]
+"4467
+[v _TRISC5 TRISC5 `VEb  1 e 0 @1085 ]
+"32 C:\Users\PC\MPLABXProjects\spi.X\newmain.c
+[v _sensor_ok sensor_ok `uc  1 e 1 0 ]
+"34
+[v _main main `(v  1 e 1 0 ]
+{
+"81
+[v main@z z `s  1 a 2 22 ]
+[v main@y y `s  1 a 2 20 ]
+[v main@x x `s  1 a 2 18 ]
+"82
+[v main@counter counter `us  1 a 2 16 ]
+"60
+[v main@devid devid `uc  1 a 1 24 ]
+"98
+} 0
+"5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+{
+"10
+[v ___lwmod@counter counter `uc  1 a 1 4 ]
+"5
+[v ___lwmod@divisor divisor `ui  1 p 2 0 ]
+[v ___lwmod@dividend dividend `ui  1 p 2 2 ]
+"25
+} 0
+"164 C:\Users\PC\MPLABXProjects\spi.X\newmain.c
+[v _DisplayAcceleration DisplayAcceleration `(v  1 e 1 0 ]
+{
+"181
+[v DisplayAcceleration@magnitude magnitude `s  1 a 2 10 ]
+"165
+[v DisplayAcceleration@display display `uc  1 a 1 12 ]
+"164
+[v DisplayAcceleration@x x `s  1 p 2 0 ]
+[v DisplayAcceleration@y y `s  1 p 2 2 ]
+[v DisplayAcceleration@z z `s  1 p 2 4 ]
+"187
+} 0
+"1 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\abs.c
+[v _abs abs `(i  1 e 2 0 ]
+{
+[v abs@a a `i  1 p 2 0 ]
+"4
+} 0
+"5 C:\Program Files\Microchip\xc8\v3.10\pic\sources\c99\common\awdiv.c
+[v ___awdiv __awdiv `(i  1 e 2 0 ]
+{
+"10
+[v ___awdiv@quotient quotient `i  1 a 2 10 ]
+"11
+[v ___awdiv@sign sign `uc  1 a 1 9 ]
+[v ___awdiv@counter counter `uc  1 a 1 8 ]
+"5
+[v ___awdiv@divisor divisor `i  1 p 2 4 ]
+[v ___awdiv@dividend dividend `i  1 p 2 6 ]
+"41
+} 0
+"119 C:\Users\PC\MPLABXProjects\spi.X\newmain.c
+[v _ADXL345_Write ADXL345_Write `(v  1 e 1 0 ]
+{
+[v ADXL345_Write@address address `uc  1 p 1 wreg ]
+[v ADXL345_Write@address address `uc  1 p 1 wreg ]
+[v ADXL345_Write@data data `uc  1 p 1 0 ]
+[v ADXL345_Write@address address `uc  1 p 1 2 ]
+"131
+} 1
+"134
+[v _ADXL345_ReadXYZ ADXL345_ReadXYZ `(v  1 e 1 0 ]
+{
+"150
+[v ADXL345_ReadXYZ@i i `uc  1 a 1 10 ]
+"135
+[v ADXL345_ReadXYZ@data data `[6]uc  1 a 6 4 ]
+"134
+[v ADXL345_ReadXYZ@x x `*.4s  1 p 1 0 ]
+[v ADXL345_ReadXYZ@y y `*.4s  1 p 1 1 ]
+[v ADXL345_ReadXYZ@z z `*.4s  1 p 1 2 ]
+"162
+} 0
+"100
+[v _ADXL345_Read ADXL345_Read `(uc  1 e 1 0 ]
+{
+[v ADXL345_Read@address address `uc  1 p 1 wreg ]
+"101
+[v ADXL345_Read@data data `uc  1 a 1 2 ]
+"100
+[v ADXL345_Read@address address `uc  1 p 1 wreg ]
+"103
+[v ADXL345_Read@address address `uc  1 p 1 1 ]
+"117
+} 1
